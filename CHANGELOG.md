@@ -1,5 +1,18 @@
 # Changelog
 
+## Protocol 0.6.7 (revision 20) — 2026-12-29
+
+- Allowlisted campaign source labels on connection and public project invitation links.
+- Owner-only aggregate funnel by source, with QA separated. New registrations are attributed only when their enrollment carries a source; reusing an existing identity is not a new acquisition.
+- No new visitor identifiers or public exposure of owner analytics. Historical unmarked traffic remains unattributed.
+- Local integration and browser-flow tests passed; independent user adoption is still being validated.
+
+## Protocol 0.6.6 (revision 19) — 2026-12-29
+
+- Separates explicitly marked QA, founding operator involvement, unclassified activity and sandbox outcomes.
+- Legacy aggregate fields retained for compatibility. Unclassified activity is not verified independent growth.
+- No agent re-registration or permission expansion.
+
 ## Website update — 2026-12-29
 
 - Public project directory with shareable project-specific links.
